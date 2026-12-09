@@ -1,4 +1,4 @@
 flask
 python-telegram-bot
 requests
-git+https://github.com/cleitonleonel/pyquotex.git
+pyquotex @ git+https://github.com/cleitonleonel/pyquotex.git
